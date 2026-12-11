@@ -1,0 +1,10 @@
+INFO     celery.worker.consumer.connection:connection.py:22 Connected to memory://localhost//
+INFO     celery.app.trace:trace.py:128 Task celery.ping[951a9894-1e7e-4b25-a89f-9c630afb202b] succeeded in 0.01068474599999547s: 'pong'
+INFO     celery.worker.strategy:strategy.py:161 Task tasks.dummy[3a9b326e-0c9d-4f85-a108-80adbd1f4d1c] received
+INFO     app.tasks.debug:debug.py:19 >>> dummy_task <<<
+INFO     app.tasks.base:base.py:28 dummy_task.on_success
+INFO     app.tasks.base:base.py:29 retval: 44
+INFO     app.tasks.base:base.py:30 task_id: 3a9b326e-0c9d-4f85-a108-80adbd1f4d1c
+INFO     app.tasks.base:base.py:31 args: []
+INFO     app.tasks.base:base.py:32 kwargs: {}
+INFO     celery.app.trace:trace.py:128 Task tasks.dummy[3a9b326e-0c9d-4f85-a108-80adbd1f4d1c] succeeded in 0.008102341000004287s: 44

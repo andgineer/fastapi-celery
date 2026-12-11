@@ -1,0 +1,14 @@
+"Status","Start Time","Stop Time","Duration in ms","Parent Suite","Suite","Sub Suite","Test Class","Test Method","Name","Description"
+"passed","Fri Dec 11 10:56:21 GMT 2026","Fri Dec 11 10:56:21 GMT 2026","437","backend.tests.api.v1.auth","test_extract_token","","","","test_extract_token",""
+"passed","Fri Dec 11 10:56:21 GMT 2026","Fri Dec 11 10:56:22 GMT 2026","1059","backend.tests.api.v1.map_reduce","test_words_count","","","","test_words_count[../map_reduce_data]",""
+"passed","Fri Dec 11 10:56:21 GMT 2026","Fri Dec 11 10:56:22 GMT 2026","91","backend.tests.api.v1.auth","test_get_token","","","","test_get_token_success",""
+"passed","Fri Dec 11 10:56:21 GMT 2026","Fri Dec 11 10:56:21 GMT 2026","176","backend.tests.api.v1","test_root","","","","test_read_root",""
+"passed","Fri Dec 11 10:56:22 GMT 2026","Fri Dec 11 10:56:22 GMT 2026","58","backend.tests.api.v1.auth","test_get_token","","","","test_get_token_wrong_password",""
+"passed","Fri Dec 11 10:56:26 GMT 2026","Fri Dec 11 10:56:27 GMT 2026","1010","backend.tests","test_celery_boilerplate","","","","test_celery_boilerplate_task_direct","
+    Shows how to test celery tasks with test worker
+    "
+"passed","Fri Dec 11 10:56:26 GMT 2026","Fri Dec 11 10:56:31 GMT 2026","4731","backend.tests.api.v1.map_reduce","test_words_count","","","","test_words_count_with_redis",""
+"passed","Fri Dec 11 10:56:21 GMT 2026","Fri Dec 11 10:56:22 GMT 2026","1204","backend.tests","test_celery_boilerplate","","","","test_celery_boilerplate_send_task","
+    Shows how to test full celery loop - sending and executing task
+    "
+"passed","Fri Dec 11 10:56:21 GMT 2026","Fri Dec 11 10:56:22 GMT 2026","502","backend.tests.api.v1.auth","test_get_token","","","","test_get_token_wrong_login",""

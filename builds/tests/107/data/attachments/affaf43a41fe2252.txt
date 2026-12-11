@@ -1,0 +1,4 @@
+INFO     testcontainers.core.container:container.py:248 Pulling image testcontainers/ryuk:0.8.1
+INFO     testcontainers.core.container:container.py:288 Container started: 538bf5d62e0f
+INFO     testcontainers.core.container:container.py:248 Pulling image redis:7.4-alpine
+INFO     testcontainers.core.container:container.py:288 Container started: bc37450aeeb0

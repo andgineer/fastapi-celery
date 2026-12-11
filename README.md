@@ -90,6 +90,18 @@ In the `/backend` folder execute:
 ./test.sh --cov  # run tests with coverage report
 ```
 
+### Run the Redis integration test
+
+With Docker running and the test dependencies installed, run this from the repository root:
+
+```console
+./test.sh --run-container-tests -m testcontainers
+```
+
+Testcontainers starts and removes an isolated Redis instance. The test submits a word-count
+request to FastAPI, processes it with a Celery worker, and reads the result back from Redis.
+GitHub CI runs this test along with the regular suite.
+
 ### Test local server
 
 ```console

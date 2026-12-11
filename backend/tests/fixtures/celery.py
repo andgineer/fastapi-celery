@@ -56,7 +56,10 @@ def celery_includes():
     Add additional imports for embedded workers
     https://docs.celeryproject.org/en/stable/userguide/testing.html
     """
-    return get_task_packages(os.path.join("backend", "app", "tasks"))
+    return [
+        package.removeprefix("backend.")
+        for package in get_task_packages(os.path.join("backend", "app", "tasks"))
+    ]
 
 
 @pytest.fixture(scope="session")

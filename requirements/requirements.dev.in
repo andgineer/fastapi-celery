@@ -10,6 +10,7 @@ pytest-xdist
 pyjwt
 pytest-benchmark
 fakeredis
+testcontainers
 pytest-clarity
 httpx
 allure-pytest

@@ -44,6 +44,11 @@ def pytest_addoption(parser):
     py.test options
     """
     parser.addoption(
+        "--run-container-tests",
+        action="store_true",
+        help="Run integration tests that start Docker containers.",
+    )
+    parser.addoption(
         "--host",
         type=str,
         dest="host",
@@ -73,6 +78,12 @@ def pytest_cmdline_main(config):
 
 
 def pytest_collection_modifyitems(config, items):
+    if not config.getoption("--run-container-tests"):
+        skip_container_tests = pytest.mark.skip(reason="Requires --run-container-tests")
+        for item in items:
+            if "testcontainers" in item.keywords:
+                item.add_marker(skip_container_tests)
+
     if config.getoption("host"):
         # Skip un-relevant tests if we test external server (option `--host`)
         skip_unittests = pytest.mark.skip(
